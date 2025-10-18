@@ -1,0 +1,125 @@
+.nav-link{
+    color: black !important;
+    font-weight: bold !important;
+    font-size: 20px !important;
+}
+
+.nav-link:hover{
+    color: darkred !important;
+    text-decoration: underline;
+}
+
+.home-img{
+    width: 100%;
+    position: relative;
+}
+
+.home-img img{
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1;
+}
+
+.over-home{
+    position: absolute;
+    top: 50%;
+    left:25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    h1{
+    font-size: 70px;
+    }
+}
+
+.home-img1{
+    width: 100%;
+    position: relative;
+}
+
+.home-img1 img{
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1;
+}
+
+.over-home1{
+    position: absolute;
+    top: 50%;
+    left:55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    h1{
+    font-size: 70px;
+    }
+}
+
+.home-img2{
+    width: 100%;
+    position: relative;
+}
+
+.home-img2 img{
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1;
+}
+
+.over-home2{
+    position: absolute;
+    top: 50%;
+    left:15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    h1{
+    font-size: 70px;
+    }
+}
+
+.con-img{
+    position: relative;
+}
+
+.con-img img{
+    object-fit: cover;
+    object-position: center;
+    filter: grayscale(100%) brightness(80%);
+
+}
+
+.grad{
+    background: linear-gradient(to right, blue, rgb(80, 80, 197), purple);
+    -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.con-over{
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   }
+
+.cat-img{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.sup{
+    width: 200px;
+    height: 200px;
+}
